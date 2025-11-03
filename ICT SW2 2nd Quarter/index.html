@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+    <style>
+
+
+label {
+    font-weight: bold; 
+    display: block; 
+    margin-top: 10px; 
+    font-size: 20px;
+}
+h1 {
+    font-weight: bold; 
+    display: contents; 
+    font-size: 35px; 
+    color: red;
+}
+h2 {
+    font-weight: bold; 
+    display: contents; 
+    font-size: 32px;
+    color: red;
+}
+
+
+    </style>
+    </head>
+<body>
+
+  <h1>Student Grade Calculator</h1>
+  <br>
+  <label>First Name</label>
+       <input type="text" id="firstName" placeholder="Enter first name">
+  <label>Last Name</label>
+       <input type="text" id="lastName" placeholder="Enter last name">
+     <br>
+
+    <h2>Enter Your Grades:</h2>
+
+    <label style="color: green;">Science</label> 
+    <input type="number" id="science">
+
+    <label style="color: red;">English</label>
+    <input type="number" id="english">
+      
+    <label style="color: purple;">ICT</label>
+    <input type="number" id="ict">
+     
+    <label style="color: blue;">Math</label>
+    <input type="number" id="math">
+
+    <label style="color: orange;">Filipino</label>
+    <input type="number" id="orange">
+
+    <label style="color: yellow;">PE</label>
+    <input type="number" id="pe">
+    
+    <br><br>
+
+    <button py-click="calculate_GWA">Calculate GWA</button>
+
+    <p id="student_info"></p>
+    <p id="summary"></p>
+    <p id="output"></p>
+     
+ <script type="py" src="main.py"></script>
+
+</body>
+    </html>
